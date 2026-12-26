@@ -1,0 +1,13 @@
+name: Control
+# No branch filter: shows whether any fork run starts a workflow_run job at all
+on:
+  workflow_run:
+    workflows: ['Develop']
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "event=${{ github.event.workflow_run.event }} repo=${{ github.event.workflow_run.head_repository.full_name }}"
