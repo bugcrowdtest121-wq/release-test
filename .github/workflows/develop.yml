@@ -7,3 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "changed by the fork, green in seconds"
+      - run: echo second
