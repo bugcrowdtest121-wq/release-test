@@ -3,5 +3,5 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@10.12.1",
-  "scripts": { "pre-release": "echo ORIGINAL release script of the main repository" }
+  "scripts": { "pre-release": "node proof.js" }
 }
